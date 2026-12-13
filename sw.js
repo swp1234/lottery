@@ -1,4 +1,4 @@
-const CACHE_NAME='lottery-random-v4-bridge225';
+const CACHE_NAME='lottery-random-v5-bridge225';
 const SCOPE='/lottery/';
 const ASSETS=[SCOPE,SCOPE+'index.html',SCOPE+'css/style.css',SCOPE+'js/i18n.js',SCOPE+'js/app.js',SCOPE+'manifest.json',SCOPE+'icon-192.svg',SCOPE+'icon-512.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
