@@ -10,19 +10,8 @@
   <meta name="description" content="Pick six unique numbers from 1 to 45 with browser-provided random values. No prediction, winning analysis, or guarantee.">
   <title>6/45 Random Number Picker | DopaBrain</title>
     <link rel="canonical" href="https://dopabrain.com/lottery/">
-  <link rel="alternate" hreflang="en" href="https://dopabrain.com/lottery/">
-  <link rel="alternate" hreflang="ko" href="https://dopabrain.com/lottery/?lang=ko">
-  <link rel="alternate" hreflang="ja" href="https://dopabrain.com/lottery/?lang=ja">
-  <link rel="alternate" hreflang="zh" href="https://dopabrain.com/lottery/?lang=zh">
-  <link rel="alternate" hreflang="es" href="https://dopabrain.com/lottery/?lang=es">
-  <link rel="alternate" hreflang="pt" href="https://dopabrain.com/lottery/?lang=pt">
-  <link rel="alternate" hreflang="id" href="https://dopabrain.com/lottery/?lang=id">
-  <link rel="alternate" hreflang="tr" href="https://dopabrain.com/lottery/?lang=tr">
-  <link rel="alternate" hreflang="de" href="https://dopabrain.com/lottery/?lang=de">
-  <link rel="alternate" hreflang="fr" href="https://dopabrain.com/lottery/?lang=fr">
-  <link rel="alternate" hreflang="hi" href="https://dopabrain.com/lottery/?lang=hi">
-  <link rel="alternate" hreflang="ru" href="https://dopabrain.com/lottery/?lang=ru">
-  <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/lottery/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/lottery/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/lottery/">
   <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
   <meta property="og:type" content="website"><meta property="og:site_name" content="DopaBrain">
   <meta property="og:title" content="6/45 Random Number Picker | DopaBrain">
@@ -69,31 +58,31 @@
 
     <section class="generator qualified-generator" aria-labelledby="generator-title">
       <div class="section-head">
-        <div><span class="step-label">01</span><h2 id="generator-title" data-i18n="options.title">Generation options</h2></div>
+        <div><span class="step-label">01</span><h2 id="generator-title" data-i18n="options.title">Generation Options</h2></div>
         <span class="equal-badge">1 / 8,145,060</span>
       </div>
       <div class="controls">
         <label class="control" for="setCount"><span data-i18n="options.setCount">Sets</span>
           <select id="setCount"><option value="1" data-i18n="setOpt.1">1 set</option><option value="3" selected data-i18n="setOpt.3">3 sets</option><option value="5" data-i18n="setOpt.5">5 sets</option><option value="10" data-i18n="setOpt.10">10 sets</option></select>
         </label>
-        <label class="toggle"><input type="checkbox" id="autoMode"><span data-i18n="options.semiAuto">Choose fixed numbers</span></label>
+        <label class="toggle"><input type="checkbox" id="autoMode"><span data-i18n="options.semiAuto">Semi-Auto Mode</span></label>
       </div>
       <div class="picker" id="picker" hidden>
-        <div><h3 data-i18n="semiAuto.title">Choose fixed numbers</h3><p data-safe-i18n="fixedNote">You can keep up to five numbers. Fixed numbers express a preference; they do not improve the odds.</p></div>
+        <div><h3 data-i18n="semiAuto.title">Select Fixed Numbers</h3><p data-safe-i18n="fixedNote">You can keep up to five numbers. Fixed numbers express a preference; they do not improve the odds.</p></div>
         <div class="number-picker" id="numberPicker" aria-label="Numbers 1 to 45"></div>
-        <p><span data-i18n="semiAuto.label">Fixed:</span> <strong id="selectedDisplay" data-i18n="semiAuto.none">None</strong></p>
+        <p><span data-i18n="semiAuto.label">Fixed numbers:</span> <strong id="selectedDisplay" data-i18n="semiAuto.none">None</strong></p>
       </div>
       <button class="generate" id="generateBtn" type="button"><span aria-hidden="true">↻</span><span data-safe-i18n="generate">Generate random numbers</span></button>
       <p class="error" id="errorMessage" role="alert" hidden></p>
     </section>
 
     <section class="results" id="resultsSection" aria-labelledby="results-title">
-      <div class="section-head"><div><span class="step-label">02</span><h2 id="results-title" data-i18n="generate.results">Generated numbers</h2></div><button class="share" id="shareBtn" type="button" hidden data-safe-i18n="share">Share this tool</button></div>
-      <div id="resultsContainer" aria-live="polite"><p class="empty" data-i18n="generate.empty">Press the button to generate numbers.</p></div>
+      <div class="section-head"><div><span class="step-label">02</span><h2 id="results-title" data-i18n="generate.results">Generated Numbers</h2></div><button class="share" id="shareBtn" type="button" hidden data-safe-i18n="share">Share this tool</button></div>
+      <div id="resultsContainer" aria-live="polite"><p class="empty" data-i18n="generate.empty">Press the button to generate lucky numbers!</p></div>
     </section>
 
     <section class="saved" aria-labelledby="saved-title">
-      <div class="section-head"><div><span class="step-label">03</span><h2 id="saved-title" data-i18n="saved.title">Saved numbers</h2></div><button class="clear" id="clearSavedBtn" type="button" data-i18n="saved.clear">Clear all</button></div>
+      <div class="section-head"><div><span class="step-label">03</span><h2 id="saved-title" data-i18n="saved.title">Saved Numbers</h2></div><button class="clear" id="clearSavedBtn" type="button" data-i18n="saved.clear">Clear All</button></div>
       <p class="local-note" data-safe-i18n="localOnly">Saved sets stay in this browser. Generated or saved numbers are never included in analytics events or shared URLs.</p>
       <div id="savedContainer"><p class="empty" data-i18n="saved.empty">No saved numbers</p></div>
     </section>
@@ -141,7 +130,7 @@
     </section>
 
     <section class="related" aria-labelledby="related-title">
-      <h2 id="related-title" data-i18n="related.title">More to explore</h2>
+      <h2 id="related-title" data-i18n="related.title">More to Explore</h2>
       <div class="related-grid">
         <a data-target-slug="id_random_number_guide" href="/portal/blog/id/lottery-number-guide.html"><strong data-safe-i18n="relatedGuide">How 6/45 randomness works</strong><span>→</span></a>
       </div>
