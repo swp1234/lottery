@@ -1,206 +1,62 @@
 {
-  "ads": {
-    "banner": "Reklam",
-    "close": "Kapat",
-    "interstitial": "Reklam"
-  },
-  "analysis": {
-    "oddEven": "Tek/Çift",
-    "range": "Aralık",
-    "sum": "Toplam",
-    "title": "Numara Analizi"
+  "meta": {
+    "title": "6/45 rastgele sayı seçici | DopaBrain",
+    "description": "Tarayıcı rastgeleliğiyle 1-45 arasından altı benzersiz sayı seçer. Tahmin veya garanti yoktur."
   },
   "app": {
-    "description": "Loto 6/45 numara üreteci, emeklilik piyangosunun şanslı numaraları ve kazanan numara analizi.",
-    "title": "Şans Numarası Üreteci - Ücretsiz Şanslı Numaralar | DopaBrain"
-  },
-  "footer": {
-    "text": "İyi şanslar! 🍀"
-  },
-  "frequency": {
-    "frequent": "Sık çıkan numaralar",
-    "rare": "Hiç çıkmayan numaralar",
-    "title": "📊 Numara Frekans Analizi"
-  },
-  "generate": {
-    "button": "Şanslı Numaralar Üret",
-    "empty": "Şanslı numaralar üretmek için düğmeye basın!",
-    "results": "Üretilen Numaralar"
-  },
-  "header": {
-    "title": "🍀 Şanslı Numaralar"
-  },
-  "info": {
-    "analysisDesc": "Analiz: Tek/çift oranı, toplam ve daha fazlası",
-    "lotto": "Loto 6/45: 1-45 arasından otomatik 6 numara seç",
-    "note": "Not: Tüm numaralar rastgele üretilmiştir",
-    "pension": "Emeklilik Piyangosу: Grup 1-5, 6 haneli numara",
-    "save": "Kaydet: Favori numaralarını kaydet",
-    "title": "📋 Nasıl Kullanılır"
+    "title": "6/45 rastgele sayı seçici",
+    "lead": "Tek dokunuşla 1 ile 45 arasından altı farklı sayı çıkar. Her grubun şansı aynıdır.",
+    "pick": "Sayılarımı seç",
+    "again": "Yeniden seç",
+    "error": "Güvenli rastgele değerler kullanılamıyor. Sayı üretilmedi."
   },
   "options": {
-    "semiAuto": "Yarı-Otomatik Modu",
-    "semiAutoHint": "Sabitleme için numaraları seç",
     "setCount": "Setler",
-    "title": "Üretim Seçenekleri"
+    "keep": "Beğendiğiniz sayıları tutun",
+    "keepNote": "En fazla beş sayı sabitlenebilir. Bu yalnızca tercihtir; olasılığı artırmaz."
   },
-  "premium": {
-    "badge": "PREMIUM",
-    "button": "YZ Numarası Talih Analizi",
-    "title": "YZ Numara Derinlemesine Analizi"
+  "sim": {
+    "title": "Hep bu grupla oynasaydınız?",
+    "lead": "Tarayıcınız tekrar tekrar altı rastgele sayı çeker ve kaçının sizinkilerle aynı olduğunu sayar.",
+    "which": "Hangi grup?",
+    "run1": "10.000 kez çek",
+    "run2": "100.000 kez çek",
+    "match": "{n} eşleşme",
+    "total": "{n} çekiliş. Haftada bir çekilişle bu yaklaşık {y} yıl sürer.",
+    "none": "Altı sayının hepsi henüz hiç eşleşmedi. Her çekilişte şans 8.145.060’ta 1’dir.",
+    "hit": "Altı sayının hepsi eşleşti! Bu, yaklaşık 8.145.060 çekilişte bir olur."
   },
-  "rec": {
-    "title": "Bunları da dene"
+  "save": {
+    "save": "Kaydet",
+    "saved": "Kaydedildi"
   },
   "saved": {
     "clear": "Tümünü Temizle",
     "empty": "Kaydedilen numara yok",
-    "title": "Kaydedilen Numaralar"
-  },
-  "semiAuto": {
-    "desc": "Sabitlemek için numaralara dokunun (max 5)",
-    "label": "Sabitlenmiş numaralar:",
-    "none": "Hiçbiri",
-    "title": "Sabitlenmiş Numaraları Seç"
-  },
-  "simulation": {
-    "button": "Kazanan Seviyesini Kontrol Et",
-    "desc": "Son 100 çekilişe dayalı",
-    "title": "Kazanma Olasılığı Simülasyonu"
-  },
-  "stats": {
-    "generated": "Üretilen",
-    "luckyDay": "Şanslı Gün",
-    "saved": "Kaydedilen",
-    "title": "İstatistikler"
-  },
-  "theme": {
-    "toggle": "Karanlık modu aç/kapat"
-  },
-  "type": {
-    "lotto": "Loto 6/45",
-    "pension": "Emeklilik Piyangosu"
-  },
-  "units": {
-    "sets": "set"
-  },
-  "alerts": {
-    "duplicate": "Bu numara zaten kaydedilmiş.",
-    "confirmDelete": "Bu numarayı sil?",
-    "confirmClearAll": "Kayıtlı tüm numaraları sil?"
-  },
-  "days": {
-    "sun": "Paz",
-    "mon": "Pzt",
-    "tue": "Sal",
-    "wed": "Çar",
-    "thu": "Per",
-    "fri": "Cum",
-    "sat": "Cts",
-    "suffix": ""
-  },
-  "buttons": {
-    "save": "Kaydet",
-    "saved": "Kaydedildi"
-  },
-  "labels": {
-    "none": "Hiçbiri"
-  },
-  "results": {
-    "lotto": "Loto 6/45 - {index}inci",
-    "pension": "Emeklilik Piyangosу - {index}inci",
-    "group": "Grup {group}",
-    "empty": "Kaydedilen numara yok",
-    "lottoLabel": "Loto 6/45",
-    "pensionLabel": "Emeklilik Piyangosу"
-  },
-  "setOpt": {
-    "1": "1 grup",
-    "2": "2 grup",
-    "3": "3 grup",
-    "5": "5 grup",
-    "10": "10 grup"
+    "title": "Kaydedilen Numaralar",
+    "note": "Kaydedilen setler bu tarayıcıda kalır. Sayılar analiz olaylarına veya paylaşılan URL’lere eklenmez.",
+    "remove": "Kaldır"
   },
   "share": {
-    "twitter": "𝕏 Twitter",
-    "copyUrl": "📋 URL Kopyala",
-    "copied": "✅ Kopyalandı!"
+    "button": "Aracı paylaş",
+    "text": "Tek dokunuşla 1 ile 45 arasından altı farklı sayı çıkar. Her grubun şansı aynıdır.",
+    "copied": "Kopyalandı!",
+    "error": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın."
   },
-  "nav": {
-    "backHome": "DopaBrain Ana Sayfa"
+  "next": {
+    "title": "Sırada bunlardan birini deneyin",
+    "tarot": "Günlük Tarot Okuması",
+    "tarotLine": "Bugün için üç kart",
+    "zodiac": "Burç Uyumu",
+    "soul": "Ruh Yaşı Testi",
+    "animal": "Hayvan Kişilik Testi",
+    "guide": "6/45 rastgeleliği nasıl çalışır"
   },
-  "accessibility": {
-    "skipMain": "Ana içeriğe atla"
-  },
-  "sim": {
-    "heading": "Kazanma Simülasyonu",
-    "intro": "Son 100 çekilişe dayalı simülasyon sonuçları.",
-    "match": "{count} numara eşleşti",
-    "expected": "Beklenen: ~{freq} kez (100 çekilişte)",
-    "prizeAmount": "Ödül: ~{prize}",
-    "noteTitle": "Bilgi",
-    "note": "Bu simülasyon istatistiksel beklenen değerlere dayanır. Gerçek olasılıklar farklı olabilir."
-  },
-  "prize": {
-    "p1": {
-      "label": "1. (Jackpot!)",
-      "freq": "~0",
-      "amount": "₩2-4Myr"
-    },
-    "p2": {
-      "label": "2. (Büyük!)",
-      "freq": "~0",
-      "amount": "₩500M-1Myr"
-    },
-    "p3": {
-      "label": "3. (Yüksek)",
-      "freq": "~0",
-      "amount": "₩1-2M"
-    },
-    "p4": {
-      "label": "4. (Kazanan)",
-      "freq": "~0",
-      "amount": "₩50K"
-    },
-    "p5": {
-      "label": "5. (İyi)",
-      "freq": "~2",
-      "amount": "₩5K"
-    }
-  },
-  "prem": {
-    "sumTitle": "Toplam Analizi",
-    "sumOk": "(Uygun aralık ✅)",
-    "sumBad": "(Aralık dışı ⚠️)",
-    "sumNote": "Tarihsel kazanan toplamları ortalaması ~130-140.",
-    "oddEvenTitle": "Tek/Çift Oranı",
-    "oddEvenOk": "Dengeli oran ✅",
-    "oddEvenBad": "Dengesiz oran ⚠️",
-    "highLowTitle": "Yüksek/Düşük Oranı",
-    "consTitle": "Ardışık Sayı Analizi",
-    "consFound": "Ardışık: {pairs} dahil",
-    "consNone": "Ardışık sayı yok",
-    "consNote": "Kazanan sayıların ~%60'ı ardışık içerir.",
-    "fortuneTitle": "AI Şans Mesajı",
-    "groupTitle": "Grup Analizi",
-    "groupDesc": "Grup {group}. Her grubun kazanma olasılığı eşittir.",
-    "numTitle": "Sayı Özellikleri",
-    "numDesc": "Her rakam bağımsız çekilir. Tüm kombinasyonlar eşit olasılığa sahiptir.",
-    "fortune": "Şans hazırlıklı olanı bulur. Bugünün sayıları pozitif enerji taşıyor."
-  },
-  "luckyMsg": {
-    "m1": "Dengeli dağılım. Kazananların %70'i benzer kalıplara sahip.",
-    "m2": "Kararlı tek/çift oranı. 3:3 veya 4:2 istatistiksel olarak daha yüksek şans.",
-    "m3": "Toplam uygun aralıkta (100-175), iyi kombinasyon.",
-    "m4": "Ardışık sayılar olasılığı olumlu etkiler.",
-    "m5": "Eşit dağılımlı aralık, ideal kombinasyon."
-  },
-  "related": {
-    "title": "Daha fazla keşfet",
-    "luckMeter": "Şans Ölçer",
-    "fortuneCookie": "Şans Kurabiyesi",
-    "numerology": "Numeroloji",
-    "dailyTarot": "Günlük Tarot"
+  "chance": {
+    "title": "Her kombinasyonun şansı aynıdır",
+    "text": "Düzenli ve dağınık görünen setler eşit olasılıktadır. Web Crypto ve tarafsız örnekleme kullanır; geçmiş çekiliş, sıcak sayı, yapay zekâ veya kazanan istatistiği kullanmaz.",
+    "boundaryTitle": "Yalnızca eğlence ve olasılık öğrenimi içindir.",
+    "boundary": "DopaBrain bilet satmaz, bahis kabul etmez, kumar operatörlerine bağlanmaz veya sonuç garantilemez."
   },
   "faq": {
     "title": "Olasılık ve Gerçek Rastgelelik Rehberi",
@@ -212,5 +68,11 @@
     "a3": "[1, 2, 3, 4, 5, 6] gibi ardışık bir dizi ile rastgele dağılmış bir kümenin matematiksel çıkma olasılığı tamamen aynıdır: 8.145.060'ta 1 (yaklaşık %0,0000123).",
     "q4": "Üretilen veya kaydedilen sayılar gizli tutuluyor mu?",
     "a4": "Evet. Tüm sayı üretimi ve kayıtlar yalnızca yerel tarayıcınızın belleğinde kalır. Hiçbir sayı verisi harici sunuculara veya analiz araçlarına aktarılmaz."
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "theme": "Açık veya koyu yap",
+    "lang": "Dili değiştir",
+    "home": "DopaBrain Ana Sayfa"
   }
 }

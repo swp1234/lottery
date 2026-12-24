@@ -1,206 +1,62 @@
 {
+  "meta": {
+    "title": "Pengacak Angka 6/45 | DopaBrain",
+    "description": "Pilih enam angka unik dari 1–45 dengan nilai acak dari peramban. Tanpa prediksi, analisis pemenang, atau jaminan."
+  },
   "app": {
-    "title": "Generator Nomor Lotre - Nomor Keberuntungan Gratis | DopaBrain",
-    "description": "Generator nomor Loto 6/45, nomor lotre pensiun yang beruntung, dan analisis nomor pemenang."
-  },
-  "header": {
-    "title": "🍀 Nomor Keberuntungan"
-  },
-  "type": {
-    "lotto": "Loto 6/45",
-    "pension": "Lotre Pensiun"
+    "title": "Pengacak Angka 6/45",
+    "lead": "Sekali ketuk, enam angka berbeda dari 1 sampai 45. Semua set punya peluang yang sama.",
+    "pick": "Pilih angkaku",
+    "again": "Pilih lagi",
+    "error": "Nilai acak aman tidak tersedia di peramban ini. Tidak ada angka yang dibuat."
   },
   "options": {
-    "title": "Opsi Pembuatan",
     "setCount": "Set",
-    "semiAuto": "Mode Semi-Otomatis",
-    "semiAutoHint": "Pilih nomor untuk menguncinya"
+    "keep": "Simpan angka yang kamu suka",
+    "keepNote": "Kamu dapat mempertahankan hingga lima angka. Angka tetap hanya menyatakan pilihan; tidak meningkatkan peluang."
   },
-  "semiAuto": {
-    "title": "Pilih Nomor yang Dikunci",
-    "desc": "Ketuk nomor untuk menguncinya (maks 5)",
-    "label": "Nomor terkunci:",
-    "none": "Tidak ada"
+  "sim": {
+    "title": "Bagaimana kalau set ini dipakai terus?",
+    "lead": "Peramban mengambil enam angka acak berulang kali, lalu menghitung berapa yang sama dengan angkamu.",
+    "which": "Set yang mana?",
+    "run1": "Undi 10.000 kali",
+    "run2": "Undi 100.000 kali",
+    "match": "{n} cocok",
+    "total": "{n} undian. Kalau seminggu sekali, itu butuh sekitar {y} tahun.",
+    "none": "Keenam angka belum pernah cocok semua. Peluangnya 1 banding 8.145.060 di setiap undian.",
+    "hit": "Keenam angka cocok! Itu terjadi kira-kira sekali dalam 8.145.060 undian."
   },
-  "generate": {
-    "button": "Hasilkan Nomor Keberuntungan",
-    "results": "Nomor yang Dihasilkan",
-    "empty": "Tekan tombol untuk menghasilkan nomor keberuntungan!"
-  },
-  "simulation": {
-    "title": "Simulasi Probabilitas Menang",
-    "desc": "Berdasarkan 100 undian terakhir",
-    "button": "Periksa Tingkat Pemenang"
-  },
-  "premium": {
-    "button": "Analisis Keberuntungan Nomor AI",
-    "badge": "PREMIUM",
-    "title": "Analisis Mendalam Nomor AI"
+  "save": {
+    "save": "Simpan",
+    "saved": "Tersimpan"
   },
   "saved": {
     "title": "Nomor Tersimpan",
     "clear": "Hapus Semua",
-    "empty": "Tidak ada nomor tersimpan"
-  },
-  "stats": {
-    "title": "Statistik",
-    "generated": "Dihasilkan",
-    "saved": "Tersimpan",
-    "luckyDay": "Hari Keberuntungan"
-  },
-  "analysis": {
-    "title": "Analisis Nomor",
-    "oddEven": "Ganjil/Genap",
-    "sum": "Jumlah",
-    "range": "Rentang"
-  },
-  "info": {
-    "title": "📋 Cara Menggunakan",
-    "lotto": "Loto 6/45: Pilih 6 nomor dari 1-45 secara otomatis",
-    "pension": "Lotre Pensiun: Grup 1-5, angka 6 digit",
-    "save": "Simpan: Simpan nomor favorit Anda",
-    "analysisDesc": "Analisis: Rasio ganjil/genap, jumlah, dan lainnya",
-    "note": "Catatan: Semua nomor dihasilkan secara acak"
-  },
-  "footer": {
-    "text": "Semoga beruntung! 🍀"
-  },
-  "ads": {
-    "banner": "Iklan",
-    "interstitial": "Iklan",
-    "close": "Tutup"
-  },
-  "rec": {
-    "title": "Coba juga"
-  },
-  "theme": {
-    "toggle": "Aktifkan mode gelap"
-  },
-  "units": {
-    "sets": "set"
-  },
-  "frequency": {
-    "title": "📊 Analisis Frekuensi Nomor",
-    "frequent": "Nomor sering keluar",
-    "rare": "Nomor jarang keluar"
-  },
-  "alerts": {
-    "duplicate": "Nomor ini sudah tersimpan.",
-    "confirmDelete": "Hapus nomor ini?",
-    "confirmClearAll": "Hapus semua nomor tersimpan?"
-  },
-  "days": {
-    "sun": "Ming",
-    "mon": "Sen",
-    "tue": "Sel",
-    "wed": "Rab",
-    "thu": "Kam",
-    "fri": "Jum",
-    "sat": "Sab",
-    "suffix": ""
-  },
-  "buttons": {
-    "save": "Simpan",
-    "saved": "Tersimpan"
-  },
-  "labels": {
-    "none": "Tidak ada"
-  },
-  "results": {
-    "lotto": "Loto 6/45 - {index}ke",
-    "pension": "Lotre Pensiun - {index}ke",
-    "group": "Grup {group}",
     "empty": "Tidak ada nomor tersimpan",
-    "lottoLabel": "Loto 6/45",
-    "pensionLabel": "Lotre Pensiun"
-  },
-  "setOpt": {
-    "1": "1 set",
-    "2": "2 set",
-    "3": "3 set",
-    "5": "5 set",
-    "10": "10 set"
+    "note": "Set tersimpan tetap di peramban ini. Angka yang dibuat atau disimpan tidak pernah dimasukkan ke event analitik atau URL berbagi.",
+    "remove": "Hapus"
   },
   "share": {
-    "twitter": "𝕏 Twitter",
-    "copyUrl": "📋 Salin URL",
-    "copied": "✅ Tersalin!"
+    "button": "Bagikan alat ini",
+    "text": "Sekali ketuk, enam angka berbeda dari 1 sampai 45. Semua set punya peluang yang sama.",
+    "copied": "Tersalin!",
+    "error": "Tautan tidak tersalin. Salin alamat dari peramban."
   },
-  "nav": {
-    "backHome": "DopaBrain Beranda"
+  "next": {
+    "title": "Coba salah satu ini",
+    "tarot": "Bacaan Tarot Harian",
+    "tarotLine": "Tiga kartu untuk hari ini",
+    "zodiac": "Kecocokan Zodiak",
+    "soul": "Tes Usia Jiwa",
+    "animal": "Tes Kepribadian Hewan",
+    "guide": "Cara kerja keacakan 6/45"
   },
-  "accessibility": {
-    "skipMain": "Langsung ke konten utama"
-  },
-  "sim": {
-    "heading": "Simulasi Hadiah",
-    "intro": "Hasil simulasi berdasarkan 100 undian terakhir.",
-    "match": "{count} nomor cocok",
-    "expected": "Diperkirakan: ~{freq} kali (per 100 undian)",
-    "prizeAmount": "Hadiah: ~{prize}",
-    "noteTitle": "Informasi",
-    "note": "Simulasi ini berdasarkan nilai statistik. Probabilitas aktual mungkin berbeda."
-  },
-  "prize": {
-    "p1": {
-      "label": "1st (Jackpot!)",
-      "freq": "~0",
-      "amount": "₩2-4M"
-    },
-    "p2": {
-      "label": "2nd (Besar!)",
-      "freq": "~0",
-      "amount": "₩500M-1B"
-    },
-    "p3": {
-      "label": "3rd (Tinggi)",
-      "freq": "~0",
-      "amount": "₩1-2M"
-    },
-    "p4": {
-      "label": "4th (Menang)",
-      "freq": "~0",
-      "amount": "₩50K"
-    },
-    "p5": {
-      "label": "5th (Lumayan)",
-      "freq": "~2",
-      "amount": "₩5K"
-    }
-  },
-  "prem": {
-    "sumTitle": "Analisis Jumlah",
-    "sumOk": "(Rentang optimal ✅)",
-    "sumBad": "(Di luar rentang ⚠️)",
-    "sumNote": "Rata-rata historis jumlah pemenang ~130-140.",
-    "oddEvenTitle": "Rasio Ganjil/Genap",
-    "oddEvenOk": "Rasio seimbang ✅",
-    "oddEvenBad": "Rasio tidak seimbang ⚠️",
-    "highLowTitle": "Rasio Tinggi/Rendah",
-    "consTitle": "Analisis Berurutan",
-    "consFound": "Berurutan: {pairs} termasuk",
-    "consNone": "Tidak ada nomor berurutan",
-    "consNote": "~60% nomor pemenang termasuk berurutan.",
-    "fortuneTitle": "Pesan Keberuntungan AI",
-    "groupTitle": "Analisis Grup",
-    "groupDesc": "Grup {group}. Setiap grup memiliki probabilitas sama.",
-    "numTitle": "Karakteristik Nomor",
-    "numDesc": "Setiap digit diundi secara independen. Semua kombinasi memiliki probabilitas sama.",
-    "fortune": "Keberuntungan berpihak pada yang siap. Nomor hari ini membawa energi positif."
-  },
-  "luckyMsg": {
-    "m1": "Kombinasi ini menunjukkan distribusi seimbang. 70% pemenang memiliki pola serupa.",
-    "m2": "Rasio ganjil/genap stabil. Rasio 3:3 atau 4:2 secara statistik lebih berpeluang.",
-    "m3": "Jumlah dalam rentang optimal (100-175), kombinasi bagus.",
-    "m4": "Nomor berurutan mempengaruhi probabilitas secara positif.",
-    "m5": "Jarak terdistribusi merata, kombinasi ideal."
-  },
-  "related": {
-    "title": "Jelajahi lainnya",
-    "luckMeter": "Pengukur Keberuntungan",
-    "fortuneCookie": "Kue Keberuntungan",
-    "numerology": "Numerologi",
-    "dailyTarot": "Tarot Harian"
+  "chance": {
+    "title": "Setiap kombinasi memiliki peluang yang sama",
+    "text": "Pola yang rapi dan set yang tersebar sama mungkinnya. Pengacak memakai nilai Web Crypto dan rejection sampling untuk menghindari bias modulo; tidak memakai undian lama, angka panas, AI, atau statistik pemenang.",
+    "boundaryTitle": "Hanya untuk hiburan dan belajar probabilitas.",
+    "boundary": "DopaBrain tidak menjual tiket, menerima taruhan, menghubungkan ke operator perjudian, atau menjamin hasil apa pun."
   },
   "faq": {
     "title": "Panduan Probabilitas & Keacakan Matematika",
@@ -212,5 +68,11 @@
     "a3": "Setiap kombinasi valid, baik berurutan seperti [1, 2, 3, 4, 5, 6] maupun acak tersebar, memiliki probabilitas matematis yang persis sama: 1 banding 8.145.060 (sekitar 0,0000123%).",
     "q4": "Apakah angka yang dibuat atau disimpan terlindungi privasinya?",
     "a4": "Ya. Semua proses dan daftar nomor tersimpan tetap berada di penyimpanan lokal peramban Anda dan tidak pernah dikirim ke server luar."
+  },
+  "ui": {
+    "skip": "Langsung ke konten",
+    "theme": "Ganti terang atau gelap",
+    "lang": "Ganti bahasa",
+    "home": "DopaBrain Beranda"
   }
 }

@@ -1,206 +1,62 @@
 {
+  "meta": {
+    "title": "Sélecteur aléatoire 6/45 | DopaBrain",
+    "description": "Choisissez six nombres uniques de 1 à 45 avec le hasard du navigateur. Sans prédiction ni garantie."
+  },
   "app": {
-    "title": "Générateur de Numéros de Loterie - Numéros Chanceux Gratuits | DopaBrain",
-    "description": "Générateur de numéros Lotto 6/45, numéros de loterie retraite chanceux et analyse des numéros gagnants."
-  },
-  "header": {
-    "title": "🍀 Numéros Chanceux"
-  },
-  "type": {
-    "lotto": "Lotto 6/45",
-    "pension": "Loterie Retraite"
+    "title": "Sélecteur aléatoire 6/45",
+    "lead": "Un geste, six nombres différents de 1 à 45. Toutes les séries ont la même chance.",
+    "pick": "Tirer mes nombres",
+    "again": "Tirer à nouveau",
+    "error": "Le navigateur ne fournit pas de valeurs aléatoires sûres. Aucun nombre n’a été généré."
   },
   "options": {
-    "title": "Options de Génération",
     "setCount": "Séries",
-    "semiAuto": "Mode Semi-Auto",
-    "semiAutoHint": "Sélectionne les numéros à fixer"
+    "keep": "Garder vos nombres préférés",
+    "keepNote": "Vous pouvez fixer jusqu’à cinq nombres. Cela exprime une préférence sans améliorer les chances."
   },
-  "semiAuto": {
-    "title": "Sélectionne les Numéros Fixes",
-    "desc": "Tape les numéros pour fixer (max 5)",
-    "label": "Numéros fixes:",
-    "none": "Aucun"
+  "sim": {
+    "title": "Et si vous jouiez toujours cette série ?",
+    "lead": "Votre navigateur tire six nombres au hasard, encore et encore, et compte combien sont identiques aux vôtres.",
+    "which": "Quelle série ?",
+    "run1": "Faire 10 000 tirages",
+    "run2": "Faire 100 000 tirages",
+    "match": "{n} en commun",
+    "total": "{n} tirages. À raison d’un par semaine, il faudrait environ {y} ans.",
+    "none": "Les six n’ont encore jamais été réunis. La chance est de 1 sur 8 145 060 à chaque tirage.",
+    "hit": "Les six sont réunis ! Cela arrive environ une fois sur 8 145 060 tirages."
   },
-  "generate": {
-    "button": "Générer les Numéros Chanceux",
-    "results": "Numéros Générés",
-    "empty": "Appuie sur le bouton pour générer les numéros chanceux!"
-  },
-  "simulation": {
-    "title": "Simulation de la Probabilité de Gain",
-    "desc": "Basée sur les 100 derniers tirages",
-    "button": "Vérifier le Classement des Gagnants"
-  },
-  "premium": {
-    "button": "Analyse de Fortune des Numéros IA",
-    "badge": "PREMIUM",
-    "title": "Analyse Profonde des Numéros IA"
+  "save": {
+    "save": "Enregistrer",
+    "saved": "Enregistré"
   },
   "saved": {
     "title": "Numéros Enregistrés",
     "clear": "Tout Effacer",
-    "empty": "Aucun numéro enregistré"
-  },
-  "stats": {
-    "title": "Statistiques",
-    "generated": "Générés",
-    "saved": "Enregistrés",
-    "luckyDay": "Jour Chanceux"
-  },
-  "analysis": {
-    "title": "Analyse des Numéros",
-    "oddEven": "Impair/Pair",
-    "sum": "Somme",
-    "range": "Plage"
-  },
-  "info": {
-    "title": "📋 Comment Utiliser",
-    "lotto": "Lotto 6/45: Sélectionne automatiquement 6 numéros de 1 à 45",
-    "pension": "Loterie Retraite: Groupes 1-5, numéro à 6 chiffres",
-    "save": "Enregistrement: Enregistre tes numéros préférés",
-    "analysisDesc": "Analyse: Ratio impair/pair, somme, et plus",
-    "note": "Remarque: Tous les numéros sont générés aléatoirement"
-  },
-  "footer": {
-    "text": "Bonne chance! 🍀"
-  },
-  "ads": {
-    "banner": "Publicité",
-    "interstitial": "Annonce",
-    "close": "Fermer"
-  },
-  "rec": {
-    "title": "Essaie aussi"
-  },
-  "theme": {
-    "toggle": "Basculer le mode sombre"
-  },
-  "units": {
-    "sets": "séries"
-  },
-  "frequency": {
-    "title": "📊 Analyse de la Fréquence des Numéros",
-    "frequent": "Numéros fréquemment tirés",
-    "rare": "Numéros jamais tirés"
-  },
-  "alerts": {
-    "duplicate": "Ce numéro est déjà enregistré.",
-    "confirmDelete": "Supprimer ce numéro?",
-    "confirmClearAll": "Supprimer tous les numéros enregistrés?"
-  },
-  "days": {
-    "sun": "Dim",
-    "mon": "Lun",
-    "tue": "Mar",
-    "wed": "Mer",
-    "thu": "Jeu",
-    "fri": "Ven",
-    "sat": "Sam",
-    "suffix": ""
-  },
-  "buttons": {
-    "save": "Enregistrer",
-    "saved": "Enregistré"
-  },
-  "labels": {
-    "none": "Aucun"
-  },
-  "results": {
-    "lotto": "Lotto 6/45 - {index}er",
-    "pension": "Loterie Retraite - {index}er",
-    "group": "Groupe {group}",
     "empty": "Aucun numéro enregistré",
-    "lottoLabel": "Lotto 6/45",
-    "pensionLabel": "Loterie Retraite"
-  },
-  "setOpt": {
-    "1": "1 groupe",
-    "2": "2 groupes",
-    "3": "3 groupes",
-    "5": "5 groupes",
-    "10": "10 groupes"
+    "note": "Les séries enregistrées restent dans ce navigateur. Les nombres ne figurent ni dans les événements analytiques ni dans les URL partagées.",
+    "remove": "Supprimer"
   },
   "share": {
-    "twitter": "𝕏 Twitter",
-    "copyUrl": "📋 Copier l'URL",
-    "copied": "✅ Copié !"
+    "button": "Partager cet outil",
+    "text": "Un geste, six nombres différents de 1 à 45. Toutes les séries ont la même chance.",
+    "copied": "Copié !",
+    "error": "Le lien n’a pas été copié. Copiez l’adresse du navigateur."
   },
-  "nav": {
-    "backHome": "DopaBrain Accueil"
+  "next": {
+    "title": "À essayer ensuite",
+    "tarot": "Lecture de Tarot Quotidienne",
+    "tarotLine": "Trois cartes pour aujourd’hui",
+    "zodiac": "Compatibilité Astrologique",
+    "soul": "Test d'Âge de l'Âme",
+    "animal": "Test de Personnalité Animale",
+    "guide": "Fonctionnement du hasard 6/45"
   },
-  "accessibility": {
-    "skipMain": "Aller au contenu principal"
-  },
-  "sim": {
-    "heading": "Simulation des gains",
-    "intro": "Résultats basés sur les 100 derniers tirages.",
-    "match": "{count} numéros correspondants",
-    "expected": "Attendu : ~{freq} fois (par 100 tirages)",
-    "prizeAmount": "Prix : ~{prize}",
-    "noteTitle": "Information",
-    "note": "Cette simulation est basée sur des valeurs statistiques. Les probabilités réelles peuvent varier."
-  },
-  "prize": {
-    "p1": {
-      "label": "1er (Jackpot !)",
-      "freq": "~0",
-      "amount": "₩2-4Mrd"
-    },
-    "p2": {
-      "label": "2e (Gros lot !)",
-      "freq": "~0",
-      "amount": "₩500M-1Mrd"
-    },
-    "p3": {
-      "label": "3e (Gros gain)",
-      "freq": "~0",
-      "amount": "₩1-2M"
-    },
-    "p4": {
-      "label": "4e (Gagnant)",
-      "freq": "~0",
-      "amount": "₩50K"
-    },
-    "p5": {
-      "label": "5e (Sympa)",
-      "freq": "~2",
-      "amount": "₩5K"
-    }
-  },
-  "prem": {
-    "sumTitle": "Analyse de la somme",
-    "sumOk": "(Plage optimale ✅)",
-    "sumBad": "(Hors plage ⚠️)",
-    "sumNote": "La moyenne historique des sommes gagnantes est ~130-140.",
-    "oddEvenTitle": "Ratio pair/impair",
-    "oddEvenOk": "Ratio équilibré ✅",
-    "oddEvenBad": "Ratio déséquilibré ⚠️",
-    "highLowTitle": "Ratio haut/bas",
-    "consTitle": "Analyse des consécutifs",
-    "consFound": "Consécutifs : {pairs} inclus",
-    "consNone": "Pas de numéros consécutifs",
-    "consNote": "~60% des numéros gagnants incluent des consécutifs.",
-    "fortuneTitle": "Message de fortune AI",
-    "groupTitle": "Analyse du groupe",
-    "groupDesc": "Groupe {group}. Chaque groupe a la même probabilité.",
-    "numTitle": "Caractéristiques du numéro",
-    "numDesc": "Chaque chiffre est tiré indépendamment. Toutes les combinaisons ont la même probabilité.",
-    "fortune": "La chance sourit aux préparés. Les numéros d'aujourd'hui portent une énergie positive."
-  },
-  "luckyMsg": {
-    "m1": "Distribution équilibrée. 70% des gagnants ont des schémas similaires.",
-    "m2": "Ratio pair/impair stable. Les ratios 3:3 ou 4:2 ont plus de chances.",
-    "m3": "La somme est dans la plage optimale (100-175), bonne combinaison.",
-    "m4": "Les numéros consécutifs influencent positivement la probabilité.",
-    "m5": "Espacement uniformément distribué, combinaison idéale."
-  },
-  "related": {
-    "title": "À découvrir",
-    "luckMeter": "Indice de Chance",
-    "fortuneCookie": "Fortune Cookie",
-    "numerology": "Numérologie",
-    "dailyTarot": "Tarot du Jour"
+  "chance": {
+    "title": "Chaque combinaison a la même chance",
+    "text": "Un motif régulier et une série dispersée ont la même probabilité. Web Crypto et un échantillonnage sans biais sont utilisés, sans anciens tirages, numéros chauds, IA ni statistiques gagnantes.",
+    "boundaryTitle": "Divertissement et apprentissage des probabilités uniquement.",
+    "boundary": "DopaBrain ne vend pas de billets, n’accepte pas de paris, ne relie aucun opérateur de jeu et ne garantit aucun résultat."
   },
   "faq": {
     "title": "Guide de Probabilité et du Hasard Mathématique",
@@ -212,5 +68,11 @@
     "a3": "Toute combinaison valide, qu'elle soit consécutive comme [1, 2, 3, 4, 5, 6] ou dispersée, possède très exactement la même probabilité mathématique : 1 chance sur 8 145 060 (environ 0,0000123%).",
     "q4": "Les combinaisons générées ou enregistrées sont-elles privées ?",
     "a4": "Oui. Toutes les opérations s'exécutent exclusivement dans votre navigateur local. Aucun numéro généré n'est transmis à des serveurs externes ou consigné dans les statistiques."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "theme": "Clair ou sombre",
+    "lang": "Changer de langue",
+    "home": "DopaBrain Accueil"
   }
 }

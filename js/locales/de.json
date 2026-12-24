@@ -1,206 +1,62 @@
 {
+  "meta": {
+    "title": "6/45-Zufallszahlenauswahl | DopaBrain",
+    "description": "Wählt sechs eindeutige Zahlen von 1 bis 45 mit Browser-Zufallswerten. Keine Vorhersage oder Garantie."
+  },
   "app": {
-    "title": "Lotto-Zahlengenerator - Kostenlose Glückszahlen | DopaBrain",
-    "description": "Lotto 6/45 Zahlengenerator, Rentenlotterie Glückszahlen und Gewinnzahlanalyse."
-  },
-  "header": {
-    "title": "🍀 Glückszahlen"
-  },
-  "type": {
-    "lotto": "Lotto 6/45",
-    "pension": "Rentenlotterie"
+    "title": "6/45-Zufallszahlenauswahl",
+    "lead": "Ein Tipp, sechs verschiedene Zahlen von 1 bis 45. Jede Auswahl hat die gleiche Chance.",
+    "pick": "Zahlen ziehen",
+    "again": "Noch einmal ziehen",
+    "error": "Sichere Zufallswerte sind nicht verfügbar. Es wurden keine Zahlen erzeugt."
   },
   "options": {
-    "title": "Generierungsoptionen",
     "setCount": "Sätze",
-    "semiAuto": "Halb-Auto-Modus",
-    "semiAutoHint": "Wähle Zahlen zum Fixieren"
+    "keep": "Lieblingszahlen behalten",
+    "keepNote": "Bis zu fünf Zahlen können festgelegt werden. Das zeigt nur eine Vorliebe und erhöht keine Chance."
   },
-  "semiAuto": {
-    "title": "Wähle fixierte Zahlen",
-    "desc": "Tippe auf Zahlen zum Fixieren (max 5)",
-    "label": "Fixierte Zahlen:",
-    "none": "Keine"
+  "sim": {
+    "title": "Was, wenn du immer diese Zahlen spielst?",
+    "lead": "Dein Browser zieht immer wieder sechs Zufallszahlen und zählt, wie viele mit deinen übereinstimmen.",
+    "which": "Welche Auswahl?",
+    "run1": "10.000-mal ziehen",
+    "run2": "100.000-mal ziehen",
+    "match": "{n} Treffer",
+    "total": "{n} Ziehungen. Bei einer pro Woche dauert das etwa {y} Jahre.",
+    "none": "Alle sechs haben bisher nie gepasst. Die Chance liegt bei jeder Ziehung bei 1 zu 8.145.060.",
+    "hit": "Alle sechs haben gepasst! Das passiert etwa einmal in 8.145.060 Ziehungen."
   },
-  "generate": {
-    "button": "Glückszahlen generieren",
-    "results": "Generierte Zahlen",
-    "empty": "Drücke den Button um Glückszahlen zu generieren!"
-  },
-  "simulation": {
-    "title": "Gewinnwahrscheinlichkeits-Simulation",
-    "desc": "Basierend auf den letzten 100 Ziehungen",
-    "button": "Gewinnstufe überprüfen"
-  },
-  "premium": {
-    "button": "KI Zahlen-Schicksal-Analyse",
-    "badge": "PREMIUM",
-    "title": "KI Zahlen-Tiefenanalyse"
+  "save": {
+    "save": "Speichern",
+    "saved": "Gespeichert"
   },
   "saved": {
     "title": "Gespeicherte Zahlen",
     "clear": "Alle löschen",
-    "empty": "Keine gespeicherten Zahlen"
-  },
-  "stats": {
-    "title": "Statistik",
-    "generated": "Generiert",
-    "saved": "Gespeichert",
-    "luckyDay": "Glückstag"
-  },
-  "analysis": {
-    "title": "Zahlenanalyse",
-    "oddEven": "Ungerade/Gerade",
-    "sum": "Summe",
-    "range": "Bereich"
-  },
-  "info": {
-    "title": "📋 So verwendest du es",
-    "lotto": "Lotto 6/45: Auto-Wahl von 6 Zahlen von 1-45",
-    "pension": "Rentenlotterie: Gruppe 1-5, 6-stellige Zahl",
-    "save": "Speichern: Speichere deine Lieblingszahlen",
-    "analysisDesc": "Analyse: Ungerade/Gerade-Verhältnis, Summe und mehr",
-    "note": "Hinweis: Alle Zahlen werden zufällig generiert"
-  },
-  "footer": {
-    "text": "Viel Glück! 🍀"
-  },
-  "ads": {
-    "banner": "Werbung",
-    "interstitial": "Anzeige",
-    "close": "Schließen"
-  },
-  "rec": {
-    "title": "Probiere auch diese"
-  },
-  "theme": {
-    "toggle": "Dunklen Modus umschalten"
-  },
-  "units": {
-    "sets": "Sätze"
-  },
-  "frequency": {
-    "title": "📊 Zahlenhäufigkeitsanalyse",
-    "frequent": "Häufig gezogene Zahlen",
-    "rare": "Nie gezogene Zahlen"
-  },
-  "alerts": {
-    "duplicate": "Diese Zahl ist bereits gespeichert.",
-    "confirmDelete": "Diese Zahl löschen?",
-    "confirmClearAll": "Alle gespeicherten Zahlen löschen?"
-  },
-  "days": {
-    "sun": "So",
-    "mon": "Mo",
-    "tue": "Di",
-    "wed": "Mi",
-    "thu": "Do",
-    "fri": "Fr",
-    "sat": "Sa",
-    "suffix": ""
-  },
-  "buttons": {
-    "save": "Speichern",
-    "saved": "Gespeichert"
-  },
-  "labels": {
-    "none": "Keine"
-  },
-  "results": {
-    "lotto": "Lotto 6/45 - {index}te",
-    "pension": "Rentenlotterie - {index}te",
-    "group": "Gruppe {group}",
     "empty": "Keine gespeicherten Zahlen",
-    "lottoLabel": "Lotto 6/45",
-    "pensionLabel": "Rentenlotterie"
-  },
-  "setOpt": {
-    "1": "1 Gruppe",
-    "2": "2 Gruppen",
-    "3": "3 Gruppen",
-    "5": "5 Gruppen",
-    "10": "10 Gruppen"
+    "note": "Gespeicherte Sätze bleiben in diesem Browser. Zahlen werden weder an Analyse-Events noch an geteilte URLs angehängt.",
+    "remove": "Entfernen"
   },
   "share": {
-    "twitter": "𝕏 Twitter",
-    "copyUrl": "📋 URL kopieren",
-    "copied": "✅ Kopiert!"
+    "button": "Tool teilen",
+    "text": "Ein Tipp, sechs verschiedene Zahlen von 1 bis 45. Jede Auswahl hat die gleiche Chance.",
+    "copied": "Kopiert!",
+    "error": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser."
   },
-  "nav": {
-    "backHome": "DopaBrain Start"
+  "next": {
+    "title": "Probier als Nächstes",
+    "tarot": "Tägliche Tarot-Lesung",
+    "tarotLine": "Drei Karten für heute",
+    "zodiac": "Sternzeichen-Kompatibilität",
+    "soul": "Seelenalter-Test",
+    "animal": "Tier-Persönlichkeitstest",
+    "guide": "So funktioniert 6/45-Zufall"
   },
-  "accessibility": {
-    "skipMain": "Zum Hauptinhalt springen"
-  },
-  "sim": {
-    "heading": "Gewinnstufen-Simulation",
-    "intro": "Ergebnisse basierend auf den letzten 100 Ziehungen.",
-    "match": "{count} Zahlen stimmen überein",
-    "expected": "Erwartet: ~{freq} Mal (pro 100 Ziehungen)",
-    "prizeAmount": "Gewinn: ~{prize}",
-    "noteTitle": "Information",
-    "note": "Diese Simulation basiert auf statistischen Erwartungswerten. Tatsächliche Wahrscheinlichkeiten können abweichen."
-  },
-  "prize": {
-    "p1": {
-      "label": "1. (Jackpot!)",
-      "freq": "~0",
-      "amount": "₩2-4Mrd"
-    },
-    "p2": {
-      "label": "2. (Großgewinn!)",
-      "freq": "~0",
-      "amount": "₩500M-1Mrd"
-    },
-    "p3": {
-      "label": "3. (Hoher Gewinn)",
-      "freq": "~0",
-      "amount": "₩1-2M"
-    },
-    "p4": {
-      "label": "4. (Gewinner)",
-      "freq": "~0",
-      "amount": "₩50K"
-    },
-    "p5": {
-      "label": "5. (Nett)",
-      "freq": "~2",
-      "amount": "₩5K"
-    }
-  },
-  "prem": {
-    "sumTitle": "Summenanalyse",
-    "sumOk": "(Optimaler Bereich ✅)",
-    "sumBad": "(Außerhalb ⚠️)",
-    "sumNote": "Der historische Durchschnitt der Gewinnsummen beträgt ~130-140.",
-    "oddEvenTitle": "Gerade/Ungerade",
-    "oddEvenOk": "Ausgewogenes Verhältnis ✅",
-    "oddEvenBad": "Unausgewogenes Verhältnis ⚠️",
-    "highLowTitle": "Hoch/Niedrig",
-    "consTitle": "Aufeinanderfolgende Zahlen",
-    "consFound": "Aufeinanderfolgend: {pairs} enthalten",
-    "consNone": "Keine aufeinanderfolgenden Zahlen",
-    "consNote": "~60% der Gewinnzahlen enthalten aufeinanderfolgende.",
-    "fortuneTitle": "AI-Glücksbotschaft",
-    "groupTitle": "Gruppenanalyse",
-    "groupDesc": "Gruppe {group}. Jede Gruppe hat gleiche Wahrscheinlichkeit.",
-    "numTitle": "Zahleneigenschaften",
-    "numDesc": "Jede Ziffer wird unabhängig gezogen. Alle Kombinationen haben gleiche Wahrscheinlichkeit.",
-    "fortune": "Glück begünstigt die Vorbereiteten. Die heutigen Zahlen tragen positive Energie."
-  },
-  "luckyMsg": {
-    "m1": "Ausgewogene Verteilung. 70% der Gewinner haben ähnliche Muster.",
-    "m2": "Stabiles Gerade/Ungerade-Verhältnis. 3:3 oder 4:2 haben höhere Chancen.",
-    "m3": "Summe im optimalen Bereich (100-175), gute Kombination.",
-    "m4": "Aufeinanderfolgende Zahlen beeinflussen die Wahrscheinlichkeit positiv.",
-    "m5": "Gleichmäßig verteilter Abstand, ideale Kombination."
-  },
-  "related": {
-    "title": "Mehr entdecken",
-    "luckMeter": "Glücksmesser",
-    "fortuneCookie": "Glückskeks",
-    "numerology": "Numerologie",
-    "dailyTarot": "Tagestarot"
+  "chance": {
+    "title": "Jede Kombination hat dieselbe Chance",
+    "text": "Ordentliche und verstreute Muster sind gleich wahrscheinlich. Verwendet Web Crypto und unverzerrte Auswahl; keine alten Ziehungen, heißen Zahlen, KI oder Gewinnstatistiken.",
+    "boundaryTitle": "Nur Unterhaltung und Wahrscheinlichkeitslernen.",
+    "boundary": "DopaBrain verkauft keine Lose, nimmt keine Wetten an, verlinkt keine Glücksspielanbieter und garantiert kein Ergebnis."
   },
   "faq": {
     "title": "Leitfaden zu Wahrscheinlichkeit und echtem Zufall",
@@ -212,5 +68,11 @@
     "a3": "Jede gültige Kombination – ob [1, 2, 3, 4, 5, 6] oder [7, 14, 21, 33, 39, 44] – besitzt exakt dieselbe mathematische Wahrscheinlichkeit von 1 zu 8.145.060 (ca. 0,0000123 %).",
     "q4": "Werden generierte oder gespeicherte Zahlen übertragen?",
     "a4": "Nein. Alle Berechnungen und Speicherungen erfolgen rein lokal in Ihrem Browser. Keine Zahlendaten werden an externe Server oder Analysedienste übertragen."
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "theme": "Hell oder dunkel",
+    "lang": "Sprache ändern",
+    "home": "DopaBrain Startseite"
   }
 }

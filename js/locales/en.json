@@ -1,206 +1,62 @@
 {
+  "meta": {
+    "title": "6/45 Random Number Picker | DopaBrain",
+    "description": "Pick six unique numbers from 1 to 45 with browser-provided random values. No prediction, winning analysis, or guarantee."
+  },
   "app": {
-    "title": "Lottery Number Generator - Free Lucky Numbers | DopaBrain",
-    "description": "Lotto 6/45 number generator, pension lottery lucky numbers, and winning number analysis."
-  },
-  "header": {
-    "title": "🍀 Lucky Numbers"
-  },
-  "type": {
-    "lotto": "Lotto 6/45",
-    "pension": "Pension Lottery"
+    "title": "6/45 Random Number Picker",
+    "lead": "One tap, six different numbers from 1 to 45. Every set has the same chance.",
+    "pick": "Pick my numbers",
+    "again": "Pick again",
+    "error": "Secure random values are unavailable in this browser. No numbers were generated."
   },
   "options": {
-    "title": "Generation Options",
     "setCount": "Sets",
-    "semiAuto": "Semi-Auto Mode",
-    "semiAutoHint": "Select numbers to fix"
+    "keep": "Keep numbers you like",
+    "keepNote": "You can keep up to five numbers. Fixed numbers express a preference; they do not improve the odds."
   },
-  "semiAuto": {
-    "title": "Select Fixed Numbers",
-    "desc": "Tap numbers to fix (max 5)",
-    "label": "Fixed numbers:",
-    "none": "None"
+  "sim": {
+    "title": "What if you played this set?",
+    "lead": "Your browser draws six random numbers again and again, and counts how many match yours.",
+    "which": "Which set?",
+    "run1": "Draw 10,000 times",
+    "run2": "Draw 100,000 times",
+    "match": "{n} match",
+    "total": "{n} draws. With one draw a week, that takes about {y} years.",
+    "none": "All six have never matched so far. The chance is 1 in 8,145,060 for each draw.",
+    "hit": "All six matched once! That happens about once in 8,145,060 draws."
   },
-  "generate": {
-    "button": "Generate Lucky Numbers",
-    "results": "Generated Numbers",
-    "empty": "Press the button to generate lucky numbers!"
-  },
-  "simulation": {
-    "title": "Winning Probability Simulation",
-    "desc": "Based on the last 100 draws",
-    "button": "Check Winning Grade"
-  },
-  "premium": {
-    "button": "AI Number Fortune Analysis",
-    "badge": "PREMIUM",
-    "title": "AI Number Deep Analysis"
+  "save": {
+    "save": "Save",
+    "saved": "Saved"
   },
   "saved": {
     "title": "Saved Numbers",
     "clear": "Clear All",
-    "empty": "No saved numbers"
-  },
-  "stats": {
-    "title": "Statistics",
-    "generated": "Generated",
-    "saved": "Saved",
-    "luckyDay": "Lucky Day"
-  },
-  "analysis": {
-    "title": "Number Analysis",
-    "oddEven": "Odd/Even",
-    "sum": "Sum",
-    "range": "Range"
-  },
-  "info": {
-    "title": "📋 How to Use",
-    "lotto": "Lotto 6/45: Auto-pick 6 numbers from 1-45",
-    "pension": "Pension Lottery: Group 1-5, 6-digit number",
-    "save": "Save: Save your favorite numbers",
-    "analysisDesc": "Analysis: Odd/even ratio, sum, and more",
-    "note": "Note: All numbers are randomly generated"
-  },
-  "footer": {
-    "text": "Good luck! 🍀"
-  },
-  "ads": {
-    "banner": "Advertisement",
-    "interstitial": "Ad",
-    "close": "Close"
-  },
-  "rec": {
-    "title": "Try these too"
-  },
-  "theme": {
-    "toggle": "Toggle dark mode"
-  },
-  "units": {
-    "sets": "sets"
-  },
-  "frequency": {
-    "title": "📊 Number Frequency Analysis",
-    "frequent": "Frequently drawn numbers",
-    "rare": "Never drawn numbers"
-  },
-  "alerts": {
-    "duplicate": "Number already saved.",
-    "confirmDelete": "Delete this number?",
-    "confirmClearAll": "Delete all saved numbers?"
-  },
-  "days": {
-    "sun": "Sun",
-    "mon": "Mon",
-    "tue": "Tue",
-    "wed": "Wed",
-    "thu": "Thu",
-    "fri": "Fri",
-    "sat": "Sat",
-    "suffix": ""
-  },
-  "buttons": {
-    "save": "Save",
-    "saved": "Saved"
-  },
-  "labels": {
-    "none": "None"
-  },
-  "results": {
-    "lotto": "Lotto 6/45 - {index}th",
-    "pension": "Pension Lottery - {index}th",
-    "group": "Group {group}",
     "empty": "No saved numbers",
-    "lottoLabel": "Lotto 6/45",
-    "pensionLabel": "Pension Lottery"
-  },
-  "setOpt": {
-    "1": "1 set",
-    "2": "2 sets",
-    "3": "3 sets",
-    "5": "5 sets",
-    "10": "10 sets"
+    "note": "Saved sets stay in this browser. Generated or saved numbers are never included in analytics events or shared URLs.",
+    "remove": "Remove"
   },
   "share": {
-    "twitter": "𝕏 Twitter",
-    "copyUrl": "📋 Copy URL",
-    "copied": "✅ Copied!"
+    "button": "Share this tool",
+    "text": "One tap, six different numbers from 1 to 45. Every set has the same chance.",
+    "copied": "Copied!",
+    "error": "The link was not copied. Copy the address from your browser."
   },
-  "nav": {
-    "backHome": "DopaBrain Home"
+  "next": {
+    "title": "Try one of these next",
+    "tarot": "Daily Tarot Reading",
+    "tarotLine": "Three cards for today",
+    "zodiac": "Zodiac Compatibility",
+    "soul": "Soul Age Test",
+    "animal": "Animal Personality Test",
+    "guide": "How 6/45 randomness works"
   },
-  "accessibility": {
-    "skipMain": "Skip to main content"
-  },
-  "sim": {
-    "heading": "Winning Grade Simulation",
-    "intro": "Simulation results based on the last 100 draws.",
-    "match": "{count} numbers matched",
-    "expected": "Expected: ~{freq} times (per 100 draws)",
-    "prizeAmount": "Prize: ~{prize}",
-    "noteTitle": "Analysis Info",
-    "note": "This simulation is based on statistical expected values. Actual probabilities may differ."
-  },
-  "prize": {
-    "p1": {
-      "label": "1st (Jackpot!)",
-      "freq": "~0",
-      "amount": "₩2-4B"
-    },
-    "p2": {
-      "label": "2nd (Big Win!)",
-      "freq": "~0",
-      "amount": "₩500M-1B"
-    },
-    "p3": {
-      "label": "3rd (High Win)",
-      "freq": "~0",
-      "amount": "₩1-2M"
-    },
-    "p4": {
-      "label": "4th (Winner)",
-      "freq": "~0",
-      "amount": "₩50K"
-    },
-    "p5": {
-      "label": "5th (Nice)",
-      "freq": "~2",
-      "amount": "₩5K"
-    }
-  },
-  "prem": {
-    "sumTitle": "Number Sum Analysis",
-    "sumOk": "(Optimal range ✅)",
-    "sumBad": "(Out of range ⚠️)",
-    "sumNote": "Historical winning sum averages about 130-140.",
-    "oddEvenTitle": "Odd/Even Ratio",
-    "oddEvenOk": "Balanced ratio ✅",
-    "oddEvenBad": "Skewed ratio ⚠️",
-    "highLowTitle": "High/Low Ratio",
-    "consTitle": "Consecutive Number Analysis",
-    "consFound": "Consecutive: {pairs} included",
-    "consNone": "No consecutive numbers",
-    "consNote": "About 60% of winning numbers include consecutive numbers.",
-    "fortuneTitle": "AI Fortune Message",
-    "groupTitle": "Group Analysis",
-    "groupDesc": "Group {group}. Each group has equal winning probability.",
-    "numTitle": "Number Characteristics",
-    "numDesc": "Each digit is drawn independently. All combinations have equal probability.",
-    "fortune": "Luck comes to those prepared. Today's numbers carry positive energy."
-  },
-  "luckyMsg": {
-    "m1": "This combination shows balanced distribution. 70% of winning numbers have similar patterns.",
-    "m2": "Stable odd/even ratio. 3:3 or 4:2 ratios statistically have higher odds.",
-    "m3": "The sum is in optimal range (100-175), making it a good combination.",
-    "m4": "Consecutive numbers positively affect winning probability.",
-    "m5": "Evenly distributed spacing makes this an ideal combination."
-  },
-  "related": {
-    "title": "More to Explore",
-    "luckMeter": "Luck Meter",
-    "fortuneCookie": "Fortune Cookie",
-    "numerology": "Numerology",
-    "dailyTarot": "Daily Tarot"
+  "chance": {
+    "title": "Every combination has the same chance",
+    "text": "A neat-looking pattern and a scattered-looking set are equally likely. The picker uses Web Crypto values and rejection sampling to avoid modulo bias; it does not use past draws, hot numbers, AI, or winning statistics.",
+    "boundaryTitle": "Entertainment and probability learning only.",
+    "boundary": "DopaBrain does not sell tickets, accept wagers, connect to gambling operators, or guarantee any result."
   },
   "faq": {
     "title": "Probability & Randomness Guide",
@@ -212,5 +68,11 @@
     "a3": "Every valid combination, whether consecutive like [1, 2, 3, 4, 5, 6] or dispersed like [7, 14, 21, 33, 39, 44], carries the exact same mathematical probability of 1 in 8,145,060 (approximately 0.0000123%).",
     "q4": "Are generated or saved number sets private?",
     "a4": "Yes. All number generation and saved sets remain strictly inside your browser's local storage. No numbers, seeds, or user selections are transmitted to external servers or recorded in telemetry."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "theme": "Switch light or dark",
+    "lang": "Change language",
+    "home": "DopaBrain Home"
   }
 }
