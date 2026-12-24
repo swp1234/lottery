@@ -67,7 +67,7 @@
     "q3": "Sind aufeinanderfolgende Zahlenfolgen unwahrscheinlicher?",
     "a3": "Jede gültige Kombination – ob [1, 2, 3, 4, 5, 6] oder [7, 14, 21, 33, 39, 44] – besitzt exakt dieselbe mathematische Wahrscheinlichkeit von 1 zu 8.145.060 (ca. 0,0000123 %).",
     "q4": "Werden generierte oder gespeicherte Zahlen übertragen?",
-    "a4": "Nein. Alle Berechnungen und Speicherungen erfolgen rein lokal in Ihrem Browser. Keine Zahlendaten werden an externe Server oder Analysedienste übertragen."
+    "a4": "Nein. Alle Berechnungen und Speicherungen erfolgen rein lokal in deinem Browser. Keine Zahlendaten werden an externe Server oder Analysedienste übertragen."
   },
   "ui": {
     "skip": "Zum Inhalt springen",
