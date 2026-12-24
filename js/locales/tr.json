@@ -4,7 +4,7 @@
     "description": "Tarayıcı rastgeleliğiyle 1-45 arasından altı benzersiz sayı seçer. Tahmin veya garanti yoktur."
   },
   "app": {
-    "title": "6/45 rastgele sayı seçici",
+    "title": "Loto Numara Üretici 6/45",
     "lead": "Tek dokunuşla 1 ile 45 arasından altı farklı sayı çıkar. Her grubun şansı aynıdır.",
     "pick": "Sayılarımı seç",
     "again": "Yeniden seç",

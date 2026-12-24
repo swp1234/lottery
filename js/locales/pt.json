@@ -4,7 +4,7 @@
     "description": "Escolha seis números únicos de 1 a 45 com valores aleatórios do navegador. Sem previsão ou garantia."
   },
   "app": {
-    "title": "Seletor aleatório 6/45",
+    "title": "Gerador de números de loteria 6/45",
     "lead": "Um toque e saem seis números diferentes de 1 a 45. Todos os grupos têm a mesma chance.",
     "pick": "Escolher meus números",
     "again": "Escolher de novo",

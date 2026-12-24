@@ -4,7 +4,7 @@
     "description": "Pick six unique numbers from 1 to 45 with browser-provided random values. No prediction, winning analysis, or guarantee."
   },
   "app": {
-    "title": "6/45 Random Number Picker",
+    "title": "Lottery Number Generator 6/45",
     "lead": "One tap, six different numbers from 1 to 45. Every set has the same chance.",
     "pick": "Pick my numbers",
     "again": "Pick again",

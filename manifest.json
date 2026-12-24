@@ -1,5 +1,5 @@
 {
-  "name": "DopaBrain 6/45 Random Number Picker",
+  "name": "DopaBrain Lottery Number Generator 6/45",
   "short_name": "6/45 Picker",
   "description": "Pick six unique numbers from 1 to 45 without prediction claims.",
   "start_url": "/lottery/",

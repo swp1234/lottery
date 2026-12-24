@@ -4,7 +4,7 @@
     "description": "Wählt sechs eindeutige Zahlen von 1 bis 45 mit Browser-Zufallswerten. Keine Vorhersage oder Garantie."
   },
   "app": {
-    "title": "6/45-Zufallszahlenauswahl",
+    "title": "Lotto-Zahlengenerator 6/45",
     "lead": "Ein Tipp, sechs verschiedene Zahlen von 1 bis 45. Jede Auswahl hat die gleiche Chance.",
     "pick": "Zahlen ziehen",
     "again": "Noch einmal ziehen",

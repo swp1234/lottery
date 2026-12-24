@@ -4,7 +4,7 @@
     "description": "Pilih enam angka unik dari 1–45 dengan nilai acak dari peramban. Tanpa prediksi, analisis pemenang, atau jaminan."
   },
   "app": {
-    "title": "Pengacak Angka 6/45",
+    "title": "Generator Nomor Lotre 6/45",
     "lead": "Sekali ketuk, enam angka berbeda dari 1 sampai 45. Semua set punya peluang yang sama.",
     "pick": "Pilih angkaku",
     "again": "Pilih lagi",
