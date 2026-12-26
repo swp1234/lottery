@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const STORAGE_KEY = "lottery_saved_v3", OLD_KEY = "lottery_saved_v2", GAME_KEY = "lottery_game";
-  // [name, how many, up to, how many extra, extra up to, languages that see it first]. Formats checked on 2026-12-27.
+  // [name, how many, up to, how many extra, extra up to, languages that see it first]. Formats checked on 2026-12-26.
   const GAMES = {
     "6-45": ["", 6, 45, 0, 0, ""],
     "6-33-1-16": ["双色球", 6, 33, 1, 16, "zh"],
