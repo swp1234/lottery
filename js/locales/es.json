@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Juegos",
     "keep": "Conservar números que te gustan",
-    "keepNote": "Puedes fijar hasta cinco números. Solo expresa una preferencia; no mejora las probabilidades."
+    "keepNote": "Puedes fijar hasta {n} números. Es solo una preferencia y no mejora la probabilidad."
   },
   "sim": {
     "title": "¿Y si jugaras siempre este grupo?",
-    "lead": "Tu navegador saca seis números al azar una y otra vez y cuenta cuántos coinciden con los tuyos.",
+    "lead": "Tu navegador repite el mismo sorteo una y otra vez y cuenta cuántos números coinciden con los tuyos.",
     "which": "¿Qué grupo?",
     "run1": "Hacer 10.000 sorteos",
     "run2": "Hacer 100.000 sorteos",
     "match": "{n} aciertos",
     "total": "{n} sorteos. Con uno por semana, harían falta unos {y} años.",
-    "none": "Los seis no han coincidido nunca por ahora. La probabilidad es de 1 entre 8.145.060 en cada sorteo.",
-    "hit": "¡Han coincidido los seis! Pasa más o menos una vez cada 8.145.060 sorteos."
+    "none": "Hasta ahora nunca han coincidido todos a la vez. La probabilidad es de 1 entre {o} en cada sorteo.",
+    "hit": "¡Han coincidido todos a la vez! Ocurre más o menos una vez cada {o} sorteos.",
+    "all": "Todos, con los números extra"
   },
   "save": {
     "save": "Guardar",
@@ -74,5 +75,11 @@
     "theme": "Cambiar entre claro y oscuro",
     "lang": "Cambiar idioma",
     "home": "DopaBrain Inicio"
+  },
+  "game": {
+    "label": "Formato",
+    "info": "Elige números distintos del 1 al {b}. Cantidad: {n}.",
+    "extra": "Números extra del 1 al {b}: {n}. Aparecen después del +.",
+    "note": "Los nombres solo ayudan a encontrar el formato. DopaBrain no tiene relación con estas loterías. Las reglas pueden cambiar; consulta el sitio oficial."
   }
 }

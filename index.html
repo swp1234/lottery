@@ -6,7 +6,7 @@
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
   <meta name="theme-color" content="#12291F">
-  <meta name="dateModified" content="2026-12-25">
+  <meta name="dateModified" content="2026-12-27">
   <meta name="description" content="Pick six unique numbers from 1 to 45 with browser-provided random values. No prediction, winning analysis, or guarantee.">
   <title>Lottery Number Generator 6/45 - Free Random Numbers | DopaBrain</title>
     <link rel="canonical" href="https://dopabrain.com/lottery/">
@@ -31,7 +31,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV');</script>
   <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="css/style.css?v=20261225">
+  <link rel="stylesheet" href="css/style.css?v=20261227">
   <link rel="icon" href="icon-192.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
@@ -67,21 +67,23 @@
     <section class="lt-pick">
       <img class="lt-cat" src="/portal/img/domains/fortune/lottery.svg" alt="" width="240" height="180">
       <h1 data-i18n="app.title">Lottery Number Generator 6/45</h1>
-      <p data-i18n="app.lead">One tap, six different numbers from 1 to 45. Every set has the same chance.</p>
+      <p id="lead" data-i18n="app.lead">One tap, six different numbers from 1 to 45. Every set has the same chance.</p>
+      <label class="lt-game"><span data-i18n="game.label">Format</span><select id="game"><option>6/45</option></select></label>
       <div id="results" class="lt-sets" aria-live="polite"></div>
       <button id="generateBtn" class="lt-btn" type="button" data-i18n="app.pick">Pick my numbers</button>
       <p id="errorMessage" class="lt-error" role="alert"></p>
       <fieldset class="lt-count"><legend data-i18n="options.setCount">Sets</legend><label><input type="radio" name="count" value="1" checked><span>1</span></label><label><input type="radio" name="count" value="3"><span>3</span></label><label><input type="radio" name="count" value="5"><span>5</span></label><label><input type="radio" name="count" value="10"><span>10</span></label></fieldset>
+      <p id="gameNote" class="lt-small" data-i18n="game.note" hidden>Names are only here to help you find the number format. DopaBrain has no connection with these lotteries. Rules can change, so check the official site.</p>
       <details class="lt-keep">
         <summary><span data-i18n="options.keep">Keep numbers you like</span> <b id="kept"></b></summary>
-        <p data-i18n="options.keepNote">You can keep up to five numbers. Fixed numbers express a preference; they do not improve the odds.</p>
+        <p id="keepNote">You can keep up to 5 numbers. Fixed numbers express a preference; they do not improve the odds.</p>
         <div id="numberPicker" class="lt-numbers"></div>
       </details>
     </section>
 
     <section id="simulation" class="lt-card" hidden aria-labelledby="sim-title">
       <h2 id="sim-title" data-i18n="sim.title">What if you played this set?</h2>
-      <p data-i18n="sim.lead">Your browser draws six random numbers again and again, and counts how many match yours.</p>
+      <p data-i18n="sim.lead">Your browser draws the same way again and again, and counts how many numbers match yours.</p>
       <div id="simPick" class="lt-which" role="group" data-i18n-aria-label="sim.which" aria-label="Which set?"></div>
       <div class="lt-actions"><button id="run1" class="lt-btn" type="button" data-i18n="sim.run1">Draw 10,000 times</button><button id="run2" class="lt-btn soft" type="button" data-i18n="sim.run2">Draw 100,000 times</button></div>
       <div id="simResult" role="status"></div>
@@ -119,7 +121,7 @@
     </section>
   </main>
   <footer class="lt-foot"><a href="/portal/" data-i18n="ui.home">DopaBrain Home</a></footer>
-  <script src="js/i18n.js?v=20261225b"></script>
-  <script src="js/app.js?v=20261225"></script>
+  <script src="js/i18n.js?v=20261227"></script>
+  <script src="js/app.js?v=20261227"></script>
 </body>
 </html>

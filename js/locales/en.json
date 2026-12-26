@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Sets",
     "keep": "Keep numbers you like",
-    "keepNote": "You can keep up to five numbers. Fixed numbers express a preference; they do not improve the odds."
+    "keepNote": "You can keep up to {n} numbers. Fixed numbers express a preference; they do not improve the odds."
   },
   "sim": {
     "title": "What if you played this set?",
-    "lead": "Your browser draws six random numbers again and again, and counts how many match yours.",
+    "lead": "Your browser draws the same way again and again, and counts how many numbers match yours.",
     "which": "Which set?",
     "run1": "Draw 10,000 times",
     "run2": "Draw 100,000 times",
     "match": "{n} match",
     "total": "{n} draws. With one draw a week, that takes about {y} years.",
-    "none": "All six have never matched so far. The chance is 1 in 8,145,060 for each draw.",
-    "hit": "All six matched once! That happens about once in 8,145,060 draws."
+    "none": "No draw has matched every number so far. The chance is 1 in {o} for each draw.",
+    "hit": "Every number matched! That happens about once in {o} draws.",
+    "all": "All, with the extra numbers"
   },
   "save": {
     "save": "Save",
@@ -74,5 +75,11 @@
     "theme": "Switch light or dark",
     "lang": "Change language",
     "home": "DopaBrain Home"
+  },
+  "game": {
+    "label": "Format",
+    "info": "Picks {n} different numbers from 1 to {b}.",
+    "extra": "Extra numbers from 1 to {b}: {n}. They are shown after the +.",
+    "note": "Names are only here to help you find the number format. DopaBrain has no connection with these lotteries. Rules can change, so check the official site."
   }
 }

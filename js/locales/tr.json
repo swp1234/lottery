@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Setler",
     "keep": "Beğendiğiniz sayıları tutun",
-    "keepNote": "En fazla beş sayı sabitlenebilir. Bu yalnızca tercihtir; olasılığı artırmaz."
+    "keepNote": "En fazla {n} sayı sabitleyebilirsin. Bu yalnızca bir tercihtir, olasılığı artırmaz."
   },
   "sim": {
     "title": "Hep bu grupla oynasaydınız?",
-    "lead": "Tarayıcınız tekrar tekrar altı rastgele sayı çeker ve kaçının sizinkilerle aynı olduğunu sayar.",
+    "lead": "Tarayıcın aynı çekilişi tekrar tekrar yapar ve kaç sayının seninkilerle aynı olduğunu sayar.",
     "which": "Hangi grup?",
     "run1": "10.000 kez çek",
     "run2": "100.000 kez çek",
     "match": "{n} eşleşme",
     "total": "{n} çekiliş. Haftada bir çekilişle bu yaklaşık {y} yıl sürer.",
-    "none": "Altı sayının hepsi henüz hiç eşleşmedi. Her çekilişte şans 8.145.060’ta 1’dir.",
-    "hit": "Altı sayının hepsi eşleşti! Bu, yaklaşık 8.145.060 çekilişte bir olur."
+    "none": "Şimdiye kadar hepsi aynı anda tutmadı. Her çekilişte olasılık {o} içinde 1.",
+    "hit": "Hepsi aynı anda tuttu! Bu ortalama {o} çekilişte bir olur.",
+    "all": "Ek sayılarla birlikte hepsi"
   },
   "save": {
     "save": "Kaydet",
@@ -74,5 +75,11 @@
     "theme": "Açık veya koyu yap",
     "lang": "Dili değiştir",
     "home": "DopaBrain Ana Sayfa"
+  },
+  "game": {
+    "label": "Biçim",
+    "info": "1 ile {b} arasından {n} farklı sayı seçilir.",
+    "extra": "1 ile {b} arasından ek sayı: {n}. Bunlar + işaretinden sonra görünür.",
+    "note": "Adlar yalnızca sayı biçimini bulmana yardım eder. DopaBrain'in bu çekilişlerle bağlantısı yoktur. Kurallar değişebilir, resmî siteye bak."
   }
 }

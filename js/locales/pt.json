@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Conjuntos",
     "keep": "Manter números de que você gosta",
-    "keepNote": "Você pode fixar até cinco números. Isso expressa preferência e não aumenta as chances."
+    "keepNote": "Você pode fixar até {n} números. Isso mostra só uma preferência e não aumenta a chance."
   },
   "sim": {
     "title": "E se você jogasse sempre este grupo?",
-    "lead": "Seu navegador sorteia seis números várias vezes e conta quantos são iguais aos seus.",
+    "lead": "Seu navegador repete o mesmo sorteio várias vezes e conta quantos números são iguais aos seus.",
     "which": "Qual grupo?",
     "run1": "Fazer 10.000 sorteios",
     "run2": "Fazer 100.000 sorteios",
     "match": "{n} iguais",
     "total": "{n} sorteios. Com um por semana, isso levaria cerca de {y} anos.",
-    "none": "Os seis nunca foram iguais até agora. A chance é de 1 em 8.145.060 em cada sorteio.",
-    "hit": "Os seis foram iguais! Isso acontece cerca de uma vez a cada 8.145.060 sorteios."
+    "none": "Até agora nunca saíram todos de uma vez. A chance é de 1 em {o} em cada sorteio.",
+    "hit": "Saíram todos de uma vez! Isso acontece cerca de uma vez a cada {o} sorteios.",
+    "all": "Todos, com os números extras"
   },
   "save": {
     "save": "Salvar",
@@ -74,5 +75,11 @@
     "theme": "Alternar claro e escuro",
     "lang": "Mudar idioma",
     "home": "DopaBrain Início"
+  },
+  "game": {
+    "label": "Formato",
+    "info": "Escolhe números diferentes de 1 a {b}. Quantidade: {n}.",
+    "extra": "Números extras de 1 a {b}: {n}. Eles aparecem depois do +.",
+    "note": "Os nomes só ajudam a achar o formato. O DopaBrain não tem ligação com essas loterias. As regras podem mudar; confira no site oficial."
   }
 }

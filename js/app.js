@@ -1,8 +1,35 @@
-// 6/45 number picker. Numbers never leave this page: they are not in the address, the shared text or any event.
+// Number picker for 6/45 and other lottery formats. Numbers never leave this page: they are not in the address, the shared text or any event.
 (() => {
   "use strict";
-  const STORAGE_KEY = "lottery_saved_v2";
-  const TOP = 45, SIZE = 6, MAX_KEPT = 5;
+  const STORAGE_KEY = "lottery_saved_v3", OLD_KEY = "lottery_saved_v2", GAME_KEY = "lottery_game";
+  // [name, how many, up to, how many extra, extra up to, languages that see it first]. Formats checked on 2026-12-27.
+  const GAMES = {
+    "6-45": ["", 6, 45, 0, 0, ""],
+    "6-33-1-16": ["双色球", 6, 33, 1, 16, "zh"],
+    "5-35-2-12": ["大乐透", 5, 35, 2, 12, "zh"],
+    "5-36-1-4": ["5 из 36", 5, 36, 1, 4, "ru"],
+    "5-69-1-26": ["Powerball", 5, 69, 1, 26, "en"],
+    "5-70-1-24": ["Mega Millions", 5, 70, 1, 24, "en"],
+    "6-49": ["LOTTO 6aus49, La Primitiva", 6, 49, 0, 0, "de es"],
+    "5-49-1-10": ["Loto (France)", 5, 49, 1, 10, "fr"],
+    "5-50-2-12": ["EuroMillions, Eurojackpot", 5, 50, 2, 12, "de es fr"],
+    "6-59": ["Lotto (UK)", 6, 59, 0, 0, ""],
+    "6-43": ["ロト6", 6, 43, 0, 0, "ja"],
+    "7-37": ["ロト7", 7, 37, 0, 0, "ja"],
+    "6-60": ["Mega-Sena, Süper Loto", 6, 60, 0, 0, "pt tr"],
+    "6-90": ["Çılgın Sayısal Loto", 6, 90, 0, 0, "tr"]
+  };
+  let game = "6-45", SIZE, TOP, EXTRA, EXTRA_TOP;
+  function useGame(key) {
+    game = Object.hasOwn(GAMES, key) ? key : "6-45";
+    [, SIZE, TOP, EXTRA, EXTRA_TOP] = GAMES[game];
+  }
+  try { useGame(localStorage.getItem(GAME_KEY)); } catch (_) { useGame("6-45"); }
+  const format = key => { const [, n, top, m, extraTop] = GAMES[key]; return `${n}/${top}${m ? ` + ${m}/${extraTop}` : ""}`; };
+  // Lotteries are not allowed in Indonesia, so that page shows the formats without names.
+  const gameName = key => (GAMES[key][0] && i18n.currentLang !== "id" ? `${GAMES[key][0]} (${format(key)})` : format(key));
+  const fill = (key, values) => Object.entries(values).reduce((text, [name, value]) => text.replace(`{${name}}`, value), t(key));
+  const ways = (n, top) => { let total = 1; for (let i = 0; i < n; i += 1) total = total * (top - i) / (i + 1); return Math.round(total); };
   const $ = id => document.getElementById(id);
   const t = key => i18n.t(key);
   const number = value => value.toLocaleString(i18n.currentLang);
@@ -29,30 +56,44 @@
     return value % max;
   }
   let kept = [];
-  function createSet() {
-    const pool = Array.from({ length: TOP }, (_, i) => i + 1).filter(n => !kept.includes(n));
-    const picked = [...kept];
-    while (picked.length < SIZE) picked.push(pool.splice(randomInt(pool.length), 1)[0]);
+  function pick(count, top, start = []) {
+    const pool = Array.from({ length: top }, (_, i) => i + 1).filter(n => !start.includes(n));
+    const picked = [...start];
+    while (picked.length < count) picked.push(pool.splice(randomInt(pool.length), 1)[0]);
     return picked.sort((a, b) => a - b);
   }
+  // A set is { g: format, n: main numbers, e: extra numbers }.
+  const createSet = () => ({ g: game, n: pick(SIZE, TOP, kept), e: pick(EXTRA, EXTRA_TOP) });
 
   let sets = [];
   let saved = loadSaved();
   function loadSaved() {
-    const valid = set => Array.isArray(set) && set.length === SIZE && new Set(set).size === SIZE && set.every(n => Number.isInteger(n) && n >= 1 && n <= TOP);
-    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]").filter(valid).slice(0, 24); } catch (_) { return []; }
+    const fits = (list, size, top) => Array.isArray(list) && list.length === size && new Set(list).size === size && list.every(n => Number.isInteger(n) && n >= 1 && n <= top);
+    const valid = set => set && Object.hasOwn(GAMES, set.g) && fits(set.n, GAMES[set.g][1], GAMES[set.g][2]) && fits(set.e, GAMES[set.g][3], GAMES[set.g][4]);
+    try {
+      const now = localStorage.getItem(STORAGE_KEY);
+      const list = now ? JSON.parse(now) : JSON.parse(localStorage.getItem(OLD_KEY) || "[]").map(n => ({ g: "6-45", n, e: [] }));
+      return list.filter(valid).slice(0, 24);
+    } catch (_) { return []; }
   }
   function store() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (_) { /* storage is off */ } }
-  const same = (a, b) => a.join() === b.join();
+  const same = (a, b) => a.g === b.g && a.n.join() === b.n.join() && a.e.join() === b.e.join();
 
-  function row(numbers, action, onAction, label) {
+  function row(set, action, onAction, label) {
     const line = document.createElement("div");
     line.className = "lt-set";
     const balls = document.createElement("div");
     balls.className = "lt-balls";
-    numbers.forEach((n, i) => {
+    if (set.n.length + set.e.length > 6) line.classList.add("many");
+    [...set.n, ...set.e].forEach((n, i) => {
+      if (i === set.n.length) {
+        const plus = document.createElement("span");
+        plus.className = "lt-plus";
+        plus.textContent = "+";
+        balls.append(plus);
+      }
       const ball = document.createElement("span");
-      ball.className = `lt-ball c${n ? Math.ceil(n / 10) : 0}`;
+      ball.className = `lt-ball c${n ? Math.ceil(n / 10 - 1) % 5 + 1 : 0}${i >= set.n.length ? " extra" : ""}`;
       ball.style.setProperty("--i", i);
       ball.textContent = n || "?";
       balls.append(ball);
@@ -83,11 +124,20 @@
         renderSets();
         renderSaved();
       }, t(has ? "save.saved" : "save.save"));
-    }) : [row(Array(SIZE).fill(0))]));
+    }) : [row({ n: Array(SIZE).fill(0), e: Array(EXTRA).fill(0) })]));
   }
   function renderSaved() {
     $("saved").hidden = !saved.length;
-    $("savedList").replaceChildren(...saved.map((set, index) => row(set, "×", () => { saved.splice(index, 1); store(); renderSets(); renderSaved(); }, t("saved.remove"))));
+    $("savedList").replaceChildren(...saved.map((set, index) => {
+      const line = row(set, "×", () => { saved.splice(index, 1); store(); renderSets(); renderSaved(); }, t("saved.remove"));
+      if (saved.every(other => other.g === "6-45")) return line;
+      const item = document.createElement("div");
+      const name = document.createElement("p");
+      name.className = "lt-small";
+      name.textContent = gameName(set.g);
+      item.append(name, line);
+      return item;
+    }));
   }
   function generate() {
     $("errorMessage").textContent = "";
@@ -102,7 +152,7 @@
     resetSimulation(0);
     $("simulation").hidden = false;
     $("after").hidden = false;
-    track("lottery_random_generate");
+    track("lottery_random_generate", { lottery_format: game });
   }
 
   // The same set is played again and again; only the totals are kept.
@@ -110,11 +160,11 @@
   function resetSimulation(index) {
     played = index;
     draws = 0;
-    hits = Array(SIZE + 1).fill(0);
+    hits = Array(SIZE + 2).fill(0); // the last place counts draws where the extra numbers matched too
     renderSimulation();
   }
   function run(times) {
-    const mine = new Set(sets[played]);
+    const mine = new Set(sets[played].n);
     const pool = Array.from({ length: TOP }, (_, i) => i + 1);
     for (let d = 0; d < times; d += 1) {
       let match = 0;
@@ -125,7 +175,8 @@
         pool[i] = drawn;
         if (mine.has(drawn)) match += 1;
       }
-      hits[match] += 1;
+      const all = EXTRA && match === SIZE && pick(EXTRA, EXTRA_TOP).join() === sets[played].e.join();
+      hits[all ? SIZE + 1 : match] += 1;
     }
     draws += times;
     renderSimulation();
@@ -138,7 +189,7 @@
       button.type = "button";
       button.textContent = index + 1;
       button.setAttribute("aria-pressed", String(index === played));
-      button.setAttribute("aria-label", set.join(", "));
+      button.setAttribute("aria-label", [...set.n, ...set.e].join(", "));
       button.addEventListener("click", () => { resetSimulation(index); $("simPick").children[index].focus(); });
       return button;
     })));
@@ -148,17 +199,18 @@
     const total = document.createElement("p");
     total.textContent = t("sim.total").replace("{n}", number(draws)).replace("{y}", number(Math.round(draws / 52.18)));
     const table = document.createElement("dl");
-    [3, 4, 5, 6].forEach(match => {
+    const jackpot = EXTRA ? SIZE + 1 : SIZE;
+    for (let match = 3; match <= jackpot; match += 1) {
       const line = document.createElement("div");
       const name = document.createElement("dt");
       const count = document.createElement("dd");
-      name.textContent = t("sim.match").replace("{n}", match);
+      name.textContent = match > SIZE ? t("sim.all") : fill("sim.match", { n: match });
       count.textContent = number(hits[match]);
       line.append(name, count);
       table.append(line);
-    });
+    }
     const note = document.createElement("p");
-    note.textContent = t(hits[6] ? "sim.hit" : "sim.none");
+    note.textContent = fill(hits[jackpot] ? "sim.hit" : "sim.none", { o: number(ways(SIZE, TOP) * ways(EXTRA, EXTRA_TOP)) });
     box.append(total, table, note);
   }
 
@@ -167,10 +219,10 @@
     [...$("numberPicker").children].forEach(button => {
       const on = kept.includes(Number(button.textContent));
       button.setAttribute("aria-pressed", String(on));
-      button.disabled = !on && kept.length === MAX_KEPT;
+      button.disabled = !on && kept.length === SIZE - 1;
     });
   }
-  $("numberPicker").append(...Array.from({ length: TOP }, (_, i) => {
+  const renderPicker = () => $("numberPicker").replaceChildren(...Array.from({ length: TOP }, (_, i) => {
     const button = document.createElement("button");
     button.type = "button";
     button.textContent = i + 1;
@@ -180,6 +232,25 @@
     });
     return button;
   }));
+
+  function renderGame() {
+    const first = key => (key === "6-45" ? 0 : GAMES[key][5].split(" ").includes(i18n.currentLang) ? 1 : 2);
+    $("game").replaceChildren(...Object.keys(GAMES).sort((a, b) => first(a) - first(b)).map(key => new Option(gameName(key), key, false, key === game)));
+    $("lead").textContent = game === "6-45" ? t("app.lead") : [fill("game.info", { n: SIZE, b: TOP }), EXTRA ? fill("game.extra", { n: EXTRA, b: EXTRA_TOP }) : ""].filter(Boolean).join(" ");
+    $("gameNote").hidden = game === "6-45";
+    $("keepNote").textContent = fill("options.keepNote", { n: SIZE - 1 });
+  }
+  $("game").addEventListener("change", () => {
+    useGame($("game").value);
+    try { localStorage.setItem(GAME_KEY, game); } catch (_) { /* storage is off */ }
+    kept = kept.filter(n => n <= TOP).slice(0, SIZE - 1);
+    sets = [];
+    $("simulation").hidden = true;
+    renderGame();
+    renderPicker();
+    renderKept();
+    renderSets();
+  });
 
   async function share() {
     const url = new URL("https://dopabrain.com/lottery/");
@@ -206,11 +277,14 @@
       link.setAttribute("href", url.pathname + url.search);
     });
     $("guideLine").hidden = i18n.currentLang !== "id"; // the guide is written in Indonesian
+    renderGame();
     renderSets();
     renderSaved();
     renderKept();
     if (sets.length) renderSimulation();
   }
+
+  renderPicker();
 
   const root = document.documentElement;
   const themeIcon = () => { $("themeToggle").textContent = root.dataset.theme === "light" ? "🌙" : "☀️"; };

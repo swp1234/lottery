@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Séries",
     "keep": "Garder vos nombres préférés",
-    "keepNote": "Vous pouvez fixer jusqu’à cinq nombres. Cela exprime une préférence sans améliorer les chances."
+    "keepNote": "Vous pouvez fixer jusqu’à {n} numéros. C’est une simple préférence, sans effet sur les chances."
   },
   "sim": {
     "title": "Et si vous jouiez toujours cette série ?",
-    "lead": "Votre navigateur tire six nombres au hasard, encore et encore, et compte combien sont identiques aux vôtres.",
+    "lead": "Votre navigateur refait le même tirage encore et encore et compte combien de numéros sont identiques aux vôtres.",
     "which": "Quelle série ?",
     "run1": "Faire 10 000 tirages",
     "run2": "Faire 100 000 tirages",
     "match": "{n} en commun",
     "total": "{n} tirages. À raison d’un par semaine, il faudrait environ {y} ans.",
-    "none": "Les six n’ont encore jamais été réunis. La chance est de 1 sur 8 145 060 à chaque tirage.",
-    "hit": "Les six sont réunis ! Cela arrive environ une fois sur 8 145 060 tirages."
+    "none": "Pour l’instant, tout n’est jamais tombé juste en même temps. La chance est de 1 sur {o} à chaque tirage.",
+    "hit": "Tout est tombé juste en même temps ! Cela arrive environ une fois sur {o} tirages.",
+    "all": "Tous, avec les numéros supplémentaires"
   },
   "save": {
     "save": "Enregistrer",
@@ -74,5 +75,11 @@
     "theme": "Clair ou sombre",
     "lang": "Changer de langue",
     "home": "DopaBrain Accueil"
+  },
+  "game": {
+    "label": "Format",
+    "info": "Choisit {n} numéros différents de 1 à {b}.",
+    "extra": "Numéros supplémentaires de 1 à {b} : {n}. Ils apparaissent après le +.",
+    "note": "Les noms servent seulement à trouver le format. DopaBrain n’a aucun lien avec ces loteries. Les règles peuvent changer, consultez le site officiel."
   }
 }

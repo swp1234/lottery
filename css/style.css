@@ -95,3 +95,10 @@ h1 { font-size: clamp(1.6rem, 7vw, 2.5rem); }
   .lt-menu button:hover, .lt-btn.soft:hover { background: var(--t-tint); }
   .lt-btn:not(.soft):hover { background: var(--t-accent-hover); }
 }
+
+.lt-game { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 16px 0 0; }
+.lt-game select { min-width: 0; max-width: 100%; min-height: 48px; padding: 8px 12px; border: 1px solid var(--t-line-strong); border-radius: 2px; background: var(--t-surface); color: var(--t-ink); font: inherit; font-size: 16px; font-weight: 700; }
+.lt-plus { align-self: center; font-weight: 800; }
+.lt-ball.extra { border-radius: 8px; }
+.lt-set.many .lt-balls { gap: clamp(2px, .8vw, 8px); }
+.lt-set.many .lt-ball, .lt-set.many:not(:only-child) .lt-ball, #savedList .lt-set.many .lt-ball { width: clamp(28px, 8.8vw, 48px); font-size: clamp(14px, 4vw, 20px); }

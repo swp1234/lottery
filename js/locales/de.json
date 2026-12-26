@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Sätze",
     "keep": "Lieblingszahlen behalten",
-    "keepNote": "Bis zu fünf Zahlen können festgelegt werden. Das zeigt nur eine Vorliebe und erhöht keine Chance."
+    "keepNote": "Du kannst bis zu {n} Zahlen festlegen. Das ist nur eine Vorliebe und erhöht die Chance nicht."
   },
   "sim": {
     "title": "Was, wenn du immer diese Zahlen spielst?",
-    "lead": "Dein Browser zieht immer wieder sechs Zufallszahlen und zählt, wie viele mit deinen übereinstimmen.",
+    "lead": "Dein Browser zieht immer wieder nach demselben Muster und zählt, wie viele Zahlen mit deinen übereinstimmen.",
     "which": "Welche Auswahl?",
     "run1": "10.000-mal ziehen",
     "run2": "100.000-mal ziehen",
     "match": "{n} Treffer",
     "total": "{n} Ziehungen. Bei einer pro Woche dauert das etwa {y} Jahre.",
-    "none": "Alle sechs haben bisher nie gepasst. Die Chance liegt bei jeder Ziehung bei 1 zu 8.145.060.",
-    "hit": "Alle sechs haben gepasst! Das passiert etwa einmal in 8.145.060 Ziehungen."
+    "none": "Bisher haben noch nie alle auf einmal gepasst. Die Chance liegt pro Ziehung bei 1 zu {o}.",
+    "hit": "Alle haben auf einmal gepasst! Das passiert im Schnitt einmal in {o} Ziehungen.",
+    "all": "Alle, mit den zusätzlichen Zahlen"
   },
   "save": {
     "save": "Speichern",
@@ -74,5 +75,11 @@
     "theme": "Hell oder dunkel",
     "lang": "Sprache ändern",
     "home": "DopaBrain Startseite"
+  },
+  "game": {
+    "label": "Format",
+    "info": "Wählt {n} verschiedene Zahlen von 1 bis {b}.",
+    "extra": "Zusätzliche Zahlen von 1 bis {b}: {n}. Sie stehen hinter dem +.",
+    "note": "Die Namen helfen nur, das Zahlenformat zu finden. DopaBrain hat keine Verbindung zu diesen Lotterien. Regeln können sich ändern, sieh auf der offiziellen Seite nach."
   }
 }

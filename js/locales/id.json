@@ -13,18 +13,19 @@
   "options": {
     "setCount": "Set",
     "keep": "Simpan angka yang kamu suka",
-    "keepNote": "Kamu dapat mempertahankan hingga lima angka. Angka tetap hanya menyatakan pilihan; tidak meningkatkan peluang."
+    "keepNote": "Kamu bisa menetapkan sampai {n} angka. Ini hanya pilihan pribadi dan tidak menaikkan peluang."
   },
   "sim": {
     "title": "Bagaimana kalau set ini dipakai terus?",
-    "lead": "Peramban mengambil enam angka acak berulang kali, lalu menghitung berapa yang sama dengan angkamu.",
+    "lead": "Browser mengundi dengan cara yang sama berulang kali dan menghitung berapa angka yang sama dengan angkamu.",
     "which": "Set yang mana?",
     "run1": "Undi 10.000 kali",
     "run2": "Undi 100.000 kali",
     "match": "{n} cocok",
     "total": "{n} undian. Kalau seminggu sekali, itu butuh sekitar {y} tahun.",
-    "none": "Keenam angka belum pernah cocok semua. Peluangnya 1 banding 8.145.060 di setiap undian.",
-    "hit": "Keenam angka cocok! Itu terjadi kira-kira sekali dalam 8.145.060 undian."
+    "none": "Sejauh ini belum pernah semuanya cocok sekaligus. Peluangnya 1 banding {o} untuk setiap undian.",
+    "hit": "Semuanya cocok sekaligus! Rata-rata ini terjadi sekali dalam {o} undian.",
+    "all": "Semua, termasuk angka tambahan"
   },
   "save": {
     "save": "Simpan",
@@ -74,5 +75,11 @@
     "theme": "Ganti terang atau gelap",
     "lang": "Ganti bahasa",
     "home": "Beranda DopaBrain"
+  },
+  "game": {
+    "label": "Format",
+    "info": "Memilih {n} angka berbeda dari 1 sampai {b}.",
+    "extra": "Angka tambahan dari 1 sampai {b}: {n}. Angka ini tampil setelah tanda +.",
+    "note": "Ini hanya format angka untuk belajar peluang. DopaBrain tidak berhubungan dengan penyelenggara undian mana pun."
   }
 }
