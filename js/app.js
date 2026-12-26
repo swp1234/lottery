@@ -256,7 +256,7 @@
     const url = new URL("https://dopabrain.com/lottery/");
     url.searchParams.set("lang", i18n.currentLang);
     const data = { title: t("app.title"), text: t("share.text"), url: url.href };
-    const copy = async () => { await navigator.clipboard.writeText(`${data.text} ${data.url}`); return t("share.copied"); };
+    const copy = async () => { if (!await SaveShare.copy(`${data.text} ${data.url}`)) throw new DOMException("", "AbortError"); return t("share.copied"); };
     const native = async () => { await navigator.share(data); return ""; };
     for (const way of touch() ? [native, copy] : [copy, native]) {
       try {
