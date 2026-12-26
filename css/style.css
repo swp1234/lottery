@@ -102,3 +102,5 @@ h1 { font-size: clamp(1.6rem, 7vw, 2.5rem); }
 .lt-ball.extra { border-radius: 8px; }
 .lt-set.many .lt-balls { gap: clamp(2px, .8vw, 8px); }
 .lt-set.many .lt-ball, .lt-set.many:not(:only-child) .lt-ball, #savedList .lt-set.many .lt-ball { width: clamp(28px, 8.8vw, 48px); font-size: clamp(14px, 4vw, 20px); }
+.lt-actions .lt-btn { min-width: 0; max-width: 100%; white-space: normal; }
+@media (max-width: 359px) { .lt-actions { grid-template-columns: 1fr; } }
